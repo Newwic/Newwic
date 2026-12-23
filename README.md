@@ -89,7 +89,7 @@ mission_control:
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Newwic&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true" alt="Newwic GitHub Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Newwic&theme=tokyonight" alt="Newwic GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Newwic&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
 
