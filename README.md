@@ -93,6 +93,12 @@ mission_control:
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Newwic&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+### 🏆 Mission Trophies
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=Newwic&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Newwic GitHub Trophies" />
+</p>
+
 ---
 
 ### 🛠️ Services Available
