@@ -106,6 +106,7 @@ mission_control:
 
 ### 📬 Establish Comms
 
+- **Email:** [newtvthnew@gmail.com](mailto:newtvthnew@gmail.com)
 - **Live Products:** [cutineo.com](https://cutineo.com/) • [acctprompt.com](https://acctprompt.com/)
 - **GitHub:** [github.com/Newwic](https://github.com/Newwic)
 - **Base:** Thailand 🇹🇭
