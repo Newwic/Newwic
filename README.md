@@ -85,8 +85,17 @@ mission_control:
 ### 📡 Flight Telemetry & GitHub Stats
 
 <p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Newwic&theme=tokyonight" alt="Newwic Profile Details" />
+</p>
+
+<p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Newwic&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Newwic GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Newwic&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Newwic&theme=tokyonight" alt="Repos per Language" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Newwic&theme=tokyonight&utcOffset=7" alt="Productive Time (UTC+7)" />
 </p>
 
 <p align="center">
@@ -96,7 +105,7 @@ mission_control:
 ### 🏆 Mission Trophies
 
 <p align="center">
-  <img src="https://github-trophies.vercel.app/?username=Newwic&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=6" alt="Newwic GitHub Trophies" />
+  <img src="https://github-trophies.vercel.app/?username=Newwic&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&margin-h=8&row=2&column=6" alt="Newwic GitHub Trophies" />
 </p>
 
 ---
