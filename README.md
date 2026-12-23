@@ -70,7 +70,7 @@ mission_control:
 ### 🌌 Domains & Research Interests
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Space_Tech-0b192c?style=flat-square&logo=nasa&logoColor=7dd3fc" alt="Space Tech" />
+  <img src="https://img.shields.io/badge/Space_Tech-0b192c?style=flat-square&logo=spacex&logoColor=7dd3fc" alt="Space Tech" />
   <img src="https://img.shields.io/badge/Mission--Critical_Systems-111827?style=flat-square&logo=target&logoColor=38bdf8" alt="Mission-Critical Systems" />
   <img src="https://img.shields.io/badge/Software_Architecture-1e293b?style=flat-square&logo=blueprint&logoColor=818cf8" alt="Software Architecture" />
   <img src="https://img.shields.io/badge/Distributed_Systems-0f172a?style=flat-square&logo=cloudflare&logoColor=f59e0b" alt="Distributed Systems" />
