@@ -34,7 +34,6 @@
 | Mission | Live Link | Payload / Overview |
 |---|---|---|
 | **CUTINEO** | [cutineo.com](https://cutineo.com/) | Omnichannel AI Commerce Inbox — Unifies LINE, Facebook, Instagram & Email with AI sales automation |
-| **AcctPrompt** | [acctprompt.com](https://acctprompt.com/) | Web platform & accounting solution |
 
 ---
 
@@ -107,7 +106,7 @@ mission_control:
 ### 📬 Establish Comms
 
 - **Email:** [newtvthnew@gmail.com](mailto:newtvthnew@gmail.com)
-- **Live Products:** [cutineo.com](https://cutineo.com/) • [acctprompt.com](https://acctprompt.com/)
+- **Live Product:** [cutineo.com](https://cutineo.com/)
 - **GitHub:** [github.com/Newwic](https://github.com/Newwic)
 - **Base:** Thailand 🇹🇭
 
