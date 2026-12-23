@@ -89,17 +89,8 @@ mission_control:
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Newwic&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Newwic GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Newwic&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&hide_rank=true" alt="Newwic GitHub Stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Newwic&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Newwic&theme=tokyonight" alt="Repos per Language" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Newwic&theme=tokyonight&utcOffset=7" alt="Productive Time (UTC+7)" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Newwic&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
