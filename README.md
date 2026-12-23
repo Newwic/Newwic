@@ -2,9 +2,9 @@
 
 # Hi there, I'm Newwic 👋
 
-**Full-Stack Developer • AI & SaaS Builder • Android / Mobile**
+**Full-Stack Developer • AI & SaaS Builder**
 
-Building clean, scalable web platforms, AI-powered SaaS tools, Android apps, and interactive 3D web experiences.  
+Building clean, scalable web platforms, business tools, and AI-powered SaaS products.  
 Open for **freelance projects, custom software development, and collaboration**.
 
 [![GitHub followers](https://img.shields.io/github/followers/Newwic?label=Followers&style=social)](https://github.com/Newwic)
@@ -17,11 +17,19 @@ Open for **freelance projects, custom software development, and collaboration**.
 
 ### 🚀 About Me
 
-- 🔭 **Currently building:** [**CUTINEO**](https://github.com/Newwic/CUTINEO) — Omnichannel Social Commerce SaaS with Unified Inbox & AI Agent
-- 💻 **Core Focus:** Full-Stack Web Apps (**Next.js / Vue.js / TypeScript**), **Supabase & Prisma**, **Android (Kotlin)**, and **AI Integrations**
-- 🤖 **AI Engineering:** Gemini Flash, LINE Messaging API, local on-device LLM (`llama.cpp`) & Thai Speech/TTS workflows
-- ☁️ **Deployment & Automation:** Cloudflare Workers, GitHub Actions CI/CD, Supabase Realtime, Upstash Redis
-- 📫 **Available for:** Custom Web Apps, SaaS MVPs, AI Chatbots / Automation & Android Apps
+- 💻 **Full-Stack Web & Mobile Developer** building practical, production-ready products
+- 🤖 **AI & Automation:** Unified inbox systems, AI sales assistants & LINE Messaging API integrations
+- ☁️ **Modern Stack:** Next.js, TypeScript, Vue.js, Tailwind CSS, Supabase, Prisma & Cloudflare Workers
+- 📫 **Available for:** Custom Web Apps, SaaS MVPs, AI Automation & Business Platforms
+
+---
+
+### 🌐 Featured Work
+
+| Product | Link | Overview |
+|---|---|---|
+| **CUTINEO** | [cutineo.com](https://cutineo.com/) | Omnichannel AI Commerce Inbox — Unifies LINE, Facebook, Instagram & Email with AI sales automation |
+| **AcctPrompt** | [acctprompt.com](https://acctprompt.com/) | Web platform & accounting solution |
 
 ---
 
@@ -37,23 +45,9 @@ Open for **freelance projects, custom software development, and collaboration**.
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Upstash Redis" />
-  <img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Three.js" />
   <img src="https://img.shields.io/badge/Cloudflare_Workers-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 </p>
-
----
-
-### 📂 Featured Projects
-
-| Project | Stack | Highlights |
-|---|---|---|
-| [**CUTINEO**](https://github.com/Newwic/CUTINEO) | Next.js 14 • TypeScript • Supabase • Gemini • Redis | Multi-tenant Omnichannel Social Commerce SaaS with Unified Inbox, LINE API adapter & AI Agent |
-| [**NEO.apk**](https://github.com/Newwic/NEO.apk) | Kotlin • Room/SQLite • `llama.cpp` • GitHub Actions | Local-first Android AI assistant with Thai speech/TTS, app launcher, PC Worker & CI/CD APK builds |
-| [**NEO-Model**](https://github.com/Newwic/NEO-Model) | Three.js • JavaScript • GLB | Interactive 3D model viewer — [Live Demo](https://newwic.github.io/NEO-Model/) |
-| [**newgame**](https://github.com/Newwic/newgame) | Vue.js • Node.js • SQL | Full-stack web app with REST API and database schema |
-| [**project-1**](https://github.com/Newwic/project-1) | Vue.js • Node.js • SQL | Full-stack Vue.js web application with backend API |
 
 ---
 
@@ -72,17 +66,17 @@ Open for **freelance projects, custom software development, and collaboration**.
 
 ### 💼 Services I Offer
 
-- **Full-Stack SaaS & Web Apps** — Next.js / Vue.js, TypeScript, Supabase, Prisma, REST APIs
-- **AI Automation & Chatbots** — Gemini / LLM integration, LINE Messaging API, unified inbox systems
-- **Android Mobile Apps** — Kotlin apps with offline/local-first storage and automated CI/CD builds
-- **Interactive 3D Web Experiences** — Three.js / GLB viewers and modern responsive interfaces
+- **Full-Stack SaaS & Web Platforms** — Next.js / Vue.js, TypeScript, Supabase, Prisma, REST APIs
+- **AI Automation & Chatbots** — AI sales assistants, LINE Messaging API, unified inbox systems
+- **Mobile App Development** — Android apps with Kotlin
+- **Custom Business Websites** — Fast, responsive, SEO-ready web solutions
 
 ---
 
 ### 📬 Contact & Collaboration
 
+- **Websites:** [cutineo.com](https://cutineo.com/) • [acctprompt.com](https://acctprompt.com/)
 - **GitHub:** [github.com/Newwic](https://github.com/Newwic)
-- **Live 3D Demo:** [newwic.github.io/NEO-Model](https://newwic.github.io/NEO-Model/)
 - **Location:** Thailand 🇹🇭
 
 > *Looking for a reliable developer to turn your idea into a working product? Reach out anytime!*
