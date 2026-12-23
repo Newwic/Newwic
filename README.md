@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Cosmic Deep-Space Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d1a,40:141d3b,100:0f3460&height=210&section=header&text=NEWWIC&fontSize=58&fontColor=e6f1ff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20SaaS%20Builder%20%E2%80%A2%20Space%20Tech%20Enthusiast&descSize=16&descAlignY=62&descColor=7dd3fc&animation=twinkling" alt="Newwic Header Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090d1a,40:141d3b,100:0f3460&height=210&section=header&text=NEWWIC&fontSize=58&fontColor=e6f1ff&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20%26%20SaaS%20Builder%20%7C%20Space%20Tech&descSize=16&descAlignY=62&descColor=7dd3fc" alt="Newwic Header Banner" />
 
 <!-- Animated Mission Subtitle -->
 <a href="https://github.com/Newwic">
